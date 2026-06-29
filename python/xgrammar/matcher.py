@@ -268,6 +268,7 @@ class GrammarMatcher(XGRObject):
         if isinstance(override_stop_tokens, int):
             override_stop_tokens = [override_stop_tokens]
 
+        print(f"\n[xgrammar editable] Instantiating GrammarMatcher (terminate_without_stop_token={terminate_without_stop_token})\n", flush=True)
         self._init_handle(
             _core.GrammarMatcher(
                 compiled_grammar._handle,

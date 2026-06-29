@@ -200,6 +200,7 @@ class GrammarCompiler(XGRObject):
             The compiled grammar.
         """
         schema_str = _convert_schema_to_str(schema)
+        print(f"\n[xgrammar editable] Compiling JSON schema:\n{schema_str[:300]}\n", flush=True)
         return CompiledGrammar._create_from_handle(
             self._handle.compile_json_schema(
                 schema_str,
